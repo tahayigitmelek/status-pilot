@@ -1,5 +1,8 @@
 # Status Pilot
 
+> [!WARNING]
+> This project is no longer maintained and has been archived. It still works as is, but it will not get updates or fixes.
+
 StatusPilot is an Obsidian plugin for managing note workflow metadata directly from YAML frontmatter. It scans your Markdown notes for status, priority, and level fields, providing a dedicated dashboard for filtering, sorting, and quickly updating your workflow states.
 
 ## Features
